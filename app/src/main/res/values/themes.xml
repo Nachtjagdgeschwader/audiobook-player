@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- On Android 12+ the colors follow the wallpaper (dynamic color); these are the fallback. -->
+    <style name="Theme.Audiobooks" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#3D5A80</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D6E3FF</item>
+        <item name="colorOnPrimaryContainer">#001B3D</item>
+        <item name="colorSecondary">#985E2B</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+    </style>
+
+    <style name="ShapeAppearance.Audiobooks.Cover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

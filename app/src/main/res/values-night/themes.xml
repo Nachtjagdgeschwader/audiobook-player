@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Audiobooks" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#A9C7FF</item>
+        <item name="colorOnPrimary">#003062</item>
+        <item name="colorPrimaryContainer">#1F4776</item>
+        <item name="colorOnPrimaryContainer">#D6E3FF</item>
+        <item name="colorSecondary">#FFB77C</item>
+        <item name="colorOnSecondary">#4F2500</item>
+    </style>
+</resources>
